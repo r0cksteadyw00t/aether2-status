@@ -1,14 +1,14 @@
 {
- "written": "2026-12-26T15:41:04+1100",
+ "written": "2026-12-26T15:44:30+1100",
  "pid": 16780,
  "bound": [
+  "7two",
   "abc",
   "abc-entertains",
   "abc-family",
   "abc-kids",
   "abc-news",
-  "nickelodeon",
-  "sbs"
+  "nickelodeon"
  ],
  "channels": {
   "abc": {
@@ -16,14 +16,14 @@
    "pid": 30324,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5385
+   "clean_seconds": 5591
   },
   "sbs": {
    "state": "RUNNING",
-   "pid": 26000,
-   "restarts": 7,
+   "pid": 29264,
+   "restarts": 8,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1416
+   "clean_seconds": 44
   },
   "seven": {
    "state": "FAILED",
@@ -51,7 +51,7 @@
    "pid": 19276,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5385
+   "clean_seconds": 5591
   },
   "7mate": {
    "state": "FAILED",
@@ -65,7 +65,7 @@
    "pid": 28180,
    "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 774
+   "clean_seconds": 980
   },
   "7flix": {
    "state": "FAILED",
@@ -79,7 +79,7 @@
    "pid": 21924,
    "restarts": 9,
    "last_error": "stalled for 10s",
-   "clean_seconds": 0
+   "clean_seconds": 199
   },
   "9gem": {
    "state": "FAILED",
@@ -128,42 +128,42 @@
    "pid": 19644,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5385
+   "clean_seconds": 5591
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 7504,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5385
+   "clean_seconds": 5591
   },
   "abc-family": {
    "state": "RUNNING",
    "pid": 14976,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5385
+   "clean_seconds": 5591
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 13632,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5385
+   "clean_seconds": 5591
   },
   "sbs-2": {
    "state": "RUNNING",
    "pid": 9980,
    "restarts": 7,
    "last_error": "stalled for 10s",
-   "clean_seconds": 254
+   "clean_seconds": 460
   },
   "sbs-food": {
    "state": "RUNNING",
    "pid": 30208,
    "restarts": 7,
    "last_error": "stalled for 10s",
-   "clean_seconds": 177
+   "clean_seconds": 383
   },
   "sbs-world-movies": {
    "state": "FAILED",

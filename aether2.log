@@ -1451,3 +1451,7 @@
 2026-12-26 15:40:47,453 INFO 7bravo: BACKOFF, restarts 9, last error: stalled for 10s
 2026-12-26 15:40:50,461 INFO 7bravo: STARTING, restarts 9, last error: stalled for 10s
 2026-12-26 15:40:57,703 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2338400 bytes)
+2026-12-26 15:40:58,500 INFO 7bravo: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 15:43:39,277 INFO sbs: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 15:43:42,287 INFO sbs: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 15:43:42,822 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 16024576 bytes)
