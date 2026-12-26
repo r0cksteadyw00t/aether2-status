@@ -1,19 +1,12 @@
 {
- "written": "2026-12-26T13:34:32+1100",
+ "written": "2026-12-26T13:41:45+1100",
  "pid": 14816,
  "bound": [
-  "10-comedy",
   "10-drama",
-  "7flix",
-  "9go",
-  "9life",
-  "abc",
   "abc-entertains",
-  "abc-family",
   "abc-kids",
   "abc-news",
   "nickelodeon",
-  "nine",
   "sbs-2",
   "sbs-food",
   "sbs-world-movies",
@@ -21,11 +14,11 @@
  ],
  "channels": {
   "abc": {
-   "state": "RUNNING",
-   "pid": 23768,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 3586
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 1,
+   "last_error": "gate: THROTTLED",
+   "clean_seconds": 0
   },
   "sbs": {
    "state": "FAILED",
@@ -42,25 +35,25 @@
    "clean_seconds": 0
   },
   "nine": {
-   "state": "RUNNING",
-   "pid": 26240,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 3582
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 1,
+   "last_error": "gate: THROTTLED",
+   "clean_seconds": 0
   },
   "ten": {
    "state": "RUNNING",
    "pid": 26384,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 3139
+   "clean_seconds": 3573
   },
   "abc-news": {
    "state": "RUNNING",
    "pid": 5348,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 3578
+   "clean_seconds": 4011
   },
   "7mate": {
    "state": "FAILED",
@@ -77,11 +70,11 @@
    "clean_seconds": 0
   },
   "7flix": {
-   "state": "RUNNING",
-   "pid": 20288,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 3577
+   "state": "STARTING",
+   "pid": null,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 0
   },
   "7bravo": {
    "state": "FAILED",
@@ -91,25 +84,25 @@
    "clean_seconds": 0
   },
   "9gem": {
-   "state": "STARTING",
+   "state": "FAILED",
    "pid": null,
    "restarts": 4,
-   "last_error": "stalled for 10s",
+   "last_error": "gate: THROTTLED",
    "clean_seconds": 0
   },
   "9go": {
-   "state": "RUNNING",
-   "pid": 29172,
-   "restarts": 1,
-   "last_error": "stalled for 10s",
-   "clean_seconds": 3311
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 6,
+   "last_error": "gate: THROTTLED",
+   "clean_seconds": 0
   },
   "9life": {
-   "state": "RUNNING",
-   "pid": 29380,
-   "restarts": 1,
-   "last_error": "stalled for 10s",
-   "clean_seconds": 3295
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 4,
+   "last_error": "gate: THROTTLED",
+   "clean_seconds": 0
   },
   "9rush": {
    "state": "FAILED",
@@ -123,63 +116,63 @@
    "pid": 29532,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 2648
+   "clean_seconds": 3081
   },
   "10-comedy": {
    "state": "RUNNING",
-   "pid": 17744,
-   "restarts": 1,
+   "pid": 8488,
+   "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 2648
+   "clean_seconds": 0
   },
   "nickelodeon": {
    "state": "RUNNING",
    "pid": 10388,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 3562
+   "clean_seconds": 3995
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 28740,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3251
+   "clean_seconds": 3684
   },
   "abc-family": {
-   "state": "RUNNING",
-   "pid": 29228,
-   "restarts": 1,
-   "last_error": "stalled for 10s",
-   "clean_seconds": 3242
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 2,
+   "last_error": "gate: THROTTLED",
+   "clean_seconds": 0
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 20248,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3229
+   "clean_seconds": 3662
   },
   "sbs-2": {
    "state": "RUNNING",
    "pid": 10508,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3223
+   "clean_seconds": 3656
   },
   "sbs-food": {
    "state": "RUNNING",
    "pid": 27732,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3197
+   "clean_seconds": 3630
   },
   "sbs-world-movies": {
    "state": "RUNNING",
    "pid": 1792,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3195
+   "clean_seconds": 3628
   },
   "nitv": {
    "state": "FAILED",
