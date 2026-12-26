@@ -1514,3 +1514,4 @@
 2026-12-27 08:33:01,023 INFO nickelodeon: RUNNING, restarts 1, last error: stalled for 10s
 2026-12-27 09:45:34,911 INFO nickelodeon: BACKOFF, restarts 2, last error: stalled for 10s
 2026-12-27 09:45:37,830 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 5322528 bytes)
+2026-12-27 09:45:37,921 INFO nickelodeon: RUNNING, restarts 2, last error: stalled for 10s
