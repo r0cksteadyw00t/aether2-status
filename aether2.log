@@ -1503,3 +1503,4 @@
 2026-12-26 20:50:04,551 INFO abc-family: BACKOFF, restarts 1, last error: stalled for 10s
 2026-12-26 20:50:07,559 INFO abc-family: STARTING, restarts 1, last error: stalled for 10s
 2026-12-26 20:50:07,803 INFO gate BYTES for https://c.mjh.nz/abc-tv-plus.m3u8 (5 segments, 4272352 bytes)
+2026-12-26 20:50:08,562 INFO abc-family: RUNNING, restarts 1, last error: stalled for 10s
