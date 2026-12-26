@@ -1370,3 +1370,51 @@
 2026-12-26 15:22:59,634 INFO 9life: RUNNING, restarts 7, last error: stalled for 10s
 2026-12-26 15:23:04,676 INFO sbs-world-movies: BACKOFF, restarts 6, last error: stalled for 10s
 2026-12-26 15:23:07,553 INFO gate BYTES for https://i.mjh.nz/.r/sbs-4syd.m3u8 (5 segments, 8507584 bytes)
+2026-12-26 15:23:07,684 INFO sbs-world-movies: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-26 15:25:16,626 INFO nitv: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 15:25:19,639 INFO nitv: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 15:25:20,257 INFO gate BYTES for https://i.mjh.nz/.r/sbs-5nsw.m3u8 (5 segments, 15071040 bytes)
+2026-12-26 15:25:20,642 INFO nitv: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 15:25:48,804 INFO nitv: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 15:26:41,079 INFO 7bravo: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 15:26:44,088 INFO 7bravo: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 15:26:51,216 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2510224 bytes)
+2026-12-26 15:26:52,109 INFO 7bravo: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 15:27:10,265 INFO 7two: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 15:27:13,276 INFO 7two: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 15:27:20,956 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 14550688 bytes)
+2026-12-26 15:27:21,305 INFO 7two: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 15:27:36,346 INFO 9life: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 15:27:39,353 INFO 9life: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 15:27:39,752 INFO gate BYTES for https://i.mjh.nz/.r/life-nsw.m3u8 (5 segments, 20236696 bytes)
+2026-12-26 15:27:40,356 INFO 9life: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-26 15:27:51,420 INFO 7two: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 15:27:54,429 INFO 7two: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 15:27:58,770 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 11105408 bytes)
+2026-12-26 15:27:59,445 INFO 7two: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 15:28:49,738 INFO sbs-2: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 15:28:52,747 INFO sbs-2: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 15:28:53,611 INFO gate BYTES for https://i.mjh.nz/.r/sbs-2syd.m3u8 (5 segments, 16367488 bytes)
+2026-12-26 15:28:53,752 INFO sbs-2: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 15:29:11,911 INFO 9gem: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 15:30:38,369 INFO sbs-world-movies: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-26 15:30:41,378 INFO sbs-world-movies: STARTING, restarts 7, last error: stalled for 10s
+2026-12-26 15:30:41,627 INFO gate BYTES for https://i.mjh.nz/.r/sbs-4syd.m3u8 (5 segments, 8808384 bytes)
+2026-12-26 15:30:42,389 INFO sbs-world-movies: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-26 15:31:12,604 INFO sbs-world-movies: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 15:31:15,613 INFO sbs-world-movies: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 15:31:16,194 INFO gate BYTES for https://i.mjh.nz/.r/sbs-4syd.m3u8 (5 segments, 9030976 bytes)
+2026-12-26 15:31:16,616 INFO sbs-world-movies: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-26 15:32:21,998 INFO 9life: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 15:32:25,016 INFO 9life: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 15:32:25,755 INFO gate BYTES for https://i.mjh.nz/.r/life-nsw.m3u8 (5 segments, 22737848 bytes)
+2026-12-26 15:32:26,023 INFO 9life: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 15:32:27,026 INFO sbs-world-movies: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 15:32:30,037 INFO sbs-world-movies: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 15:32:30,294 INFO gate BYTES for https://i.mjh.nz/.r/sbs-4syd.m3u8 (5 segments, 8501568 bytes)
+2026-12-26 15:32:31,058 INFO sbs-world-movies: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 15:32:48,167 INFO sbs-world-movies: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 15:33:19,278 INFO 7mate: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 15:34:09,539 INFO 7bravo: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 15:34:12,556 INFO 7bravo: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 15:34:19,796 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2319968 bytes)
