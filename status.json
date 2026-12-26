@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T15:53:53+1100",
+ "written": "2026-12-26T15:54:31+1100",
  "pid": 16780,
  "bound": [
   "abc",
@@ -16,14 +16,14 @@
    "pid": 30324,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6153
+   "clean_seconds": 6192
   },
   "sbs": {
    "state": "RUNNING",
    "pid": 29264,
    "restarts": 8,
    "last_error": "stalled for 10s",
-   "clean_seconds": 606
+   "clean_seconds": 644
   },
   "seven": {
    "state": "FAILED",
@@ -51,7 +51,7 @@
    "pid": 19276,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6153
+   "clean_seconds": 6192
   },
   "7mate": {
    "state": "FAILED",
@@ -65,7 +65,7 @@
    "pid": 4384,
    "restarts": 6,
    "last_error": "stalled for 10s",
-   "clean_seconds": 132
+   "clean_seconds": 170
   },
   "7flix": {
    "state": "FAILED",
@@ -79,7 +79,7 @@
    "pid": 21924,
    "restarts": 9,
    "last_error": "stalled for 10s",
-   "clean_seconds": 761
+   "clean_seconds": 799
   },
   "9gem": {
    "state": "FAILED",
@@ -128,35 +128,35 @@
    "pid": 19644,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6153
+   "clean_seconds": 6192
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 7504,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6153
+   "clean_seconds": 6192
   },
   "abc-family": {
    "state": "RUNNING",
    "pid": 14976,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6153
+   "clean_seconds": 6192
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 13632,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6153
+   "clean_seconds": 6192
   },
   "sbs-2": {
    "state": "RUNNING",
    "pid": 9980,
    "restarts": 7,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1022
+   "clean_seconds": 1061
   },
   "sbs-food": {
    "state": "FAILED",
