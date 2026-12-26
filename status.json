@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T16:04:30+1100",
+ "written": "2026-12-26T16:14:31+1100",
  "pid": 16780,
  "bound": [
   "7bravo",
@@ -8,8 +8,7 @@
   "abc-family",
   "abc-kids",
   "abc-news",
-  "nickelodeon",
-  "sbs-2"
+  "nickelodeon"
  ],
  "channels": {
   "abc": {
@@ -17,14 +16,14 @@
    "pid": 30324,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6791
+   "clean_seconds": 7392
   },
   "sbs": {
-   "state": "RUNNING",
-   "pid": 28936,
-   "restarts": 9,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 425
+   "clean_seconds": 0
   },
   "seven": {
    "state": "FAILED",
@@ -52,7 +51,7 @@
    "pid": 19276,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6791
+   "clean_seconds": 7392
   },
   "7mate": {
    "state": "FAILED",
@@ -62,11 +61,11 @@
    "clean_seconds": 0
   },
   "7two": {
-   "state": "RUNNING",
-   "pid": 27732,
-   "restarts": 9,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 136
+   "clean_seconds": 0
   },
   "7flix": {
    "state": "FAILED",
@@ -80,7 +79,7 @@
    "pid": 21924,
    "restarts": 9,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1399
+   "clean_seconds": 2000
   },
   "9gem": {
    "state": "FAILED",
@@ -129,35 +128,35 @@
    "pid": 19644,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6791
+   "clean_seconds": 7392
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 7504,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6791
+   "clean_seconds": 7392
   },
   "abc-family": {
    "state": "RUNNING",
    "pid": 14976,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6791
+   "clean_seconds": 7392
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 13632,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 6791
+   "clean_seconds": 7392
   },
   "sbs-2": {
-   "state": "RUNNING",
-   "pid": 9980,
-   "restarts": 7,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1660
+   "clean_seconds": 0
   },
   "sbs-food": {
    "state": "FAILED",

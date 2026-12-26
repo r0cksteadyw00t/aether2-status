@@ -1483,3 +1483,14 @@
 2026-12-26 16:01:47,220 INFO 7two: BACKOFF, restarts 9, last error: stalled for 10s
 2026-12-26 16:01:50,230 INFO 7two: STARTING, restarts 9, last error: stalled for 10s
 2026-12-26 16:01:59,231 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 11906464 bytes)
+2026-12-26 16:01:59,259 INFO 7two: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 16:04:31,878 INFO sbs-2: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 16:04:34,886 INFO sbs-2: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 16:04:35,877 INFO gate BYTES for https://i.mjh.nz/.r/sbs-2syd.m3u8 (5 segments, 16963072 bytes)
+2026-12-26 16:04:35,888 INFO sbs-2: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-26 16:05:40,120 INFO sbs-2: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 16:05:43,132 INFO sbs-2: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 16:05:43,350 INFO gate BYTES for https://i.mjh.nz/.r/sbs-2syd.m3u8 (5 segments, 14728144 bytes)
+2026-12-26 16:05:44,135 INFO sbs-2: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 16:06:01,207 INFO sbs-2: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 16:08:55,224 INFO sbs: FAILED, restarts 10, last error: stalled for 10s
