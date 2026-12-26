@@ -1418,3 +1418,36 @@
 2026-12-26 15:34:09,539 INFO 7bravo: BACKOFF, restarts 5, last error: stalled for 10s
 2026-12-26 15:34:12,556 INFO 7bravo: STARTING, restarts 5, last error: stalled for 10s
 2026-12-26 15:34:19,796 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2319968 bytes)
+2026-12-26 15:34:20,580 INFO 7bravo: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 15:34:36,671 INFO 7bravo: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-26 15:34:39,683 INFO 7bravo: STARTING, restarts 6, last error: stalled for 10s
+2026-12-26 15:34:49,645 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2405696 bytes)
+2026-12-26 15:34:49,730 INFO 7bravo: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-26 15:35:31,889 INFO sbs-2: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-26 15:35:34,897 INFO sbs-2: STARTING, restarts 6, last error: stalled for 10s
+2026-12-26 15:35:35,194 INFO gate BYTES for https://i.mjh.nz/.r/sbs-2syd.m3u8 (5 segments, 15714752 bytes)
+2026-12-26 15:35:35,900 INFO sbs-2: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-26 15:36:39,273 INFO sbs-2: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-26 15:36:42,284 INFO sbs-2: STARTING, restarts 7, last error: stalled for 10s
+2026-12-26 15:36:42,551 INFO gate BYTES for https://i.mjh.nz/.r/sbs-2syd.m3u8 (5 segments, 15850112 bytes)
+2026-12-26 15:36:43,304 INFO sbs-2: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-26 15:37:06,372 INFO sbs-food: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-26 15:37:09,382 INFO sbs-food: STARTING, restarts 6, last error: stalled for 10s
+2026-12-26 15:37:09,972 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 8856512 bytes)
+2026-12-26 15:37:10,384 INFO sbs-food: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-26 15:38:00,637 INFO sbs-food: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-26 15:38:03,656 INFO sbs-food: STARTING, restarts 7, last error: stalled for 10s
+2026-12-26 15:38:04,070 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 8477504 bytes)
+2026-12-26 15:38:04,681 INFO sbs-food: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-26 15:38:36,897 INFO 9life: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 15:39:51,251 INFO 7bravo: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-26 15:39:54,263 INFO 7bravo: STARTING, restarts 7, last error: stalled for 10s
+2026-12-26 15:40:03,956 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2860096 bytes)
+2026-12-26 15:40:04,296 INFO 7bravo: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-26 15:40:20,351 INFO 7bravo: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 15:40:23,360 INFO 7bravo: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 15:40:30,870 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2712320 bytes)
+2026-12-26 15:40:31,383 INFO 7bravo: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-26 15:40:47,453 INFO 7bravo: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 15:40:50,461 INFO 7bravo: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 15:40:57,703 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2338400 bytes)
