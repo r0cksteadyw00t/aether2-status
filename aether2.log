@@ -1,0 +1,102 @@
+2026-12-26 10:27:51,587 INFO started, pid 26552, 2 of 24 channels at a time
+2026-12-26 10:27:52,705 INFO abc: gate BYTES (5 segments, 6289952 bytes)
+2026-12-26 10:27:52,889 INFO sbs: gate BYTES (5 segments, 15218432 bytes)
+2026-12-26 10:27:52,913 DEBUG abc: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:27:53,056 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:27:55,424 DEBUG sbs: ffmpeg: [h264 @ 000002057a0ceb80] Increasing reorder buffer to 2
+2026-12-26 10:27:55,425 DEBUG sbs: ffmpeg: [h264 @ 000002057a115b40] Increasing reorder buffer to 2
+2026-12-26 10:27:55,426 DEBUG sbs: ffmpeg: [h264 @ 000002057a115400] Increasing reorder buffer to 2
+2026-12-26 10:27:55,426 DEBUG sbs: ffmpeg: [h264 @ 000002057a207380] Increasing reorder buffer to 2
+2026-12-26 10:27:55,426 DEBUG sbs: ffmpeg: [h264 @ 000002057a208240] Increasing reorder buffer to 2
+2026-12-26 10:27:55,453 DEBUG sbs: ffmpeg: [mpegts @ 0000020579edc6c0] PES packet size mismatch
+2026-12-26 10:27:55,453 DEBUG sbs: ffmpeg: [mpegts @ 0000020579edc6c0] Packet corrupt (stream = 0, dts = 3589728494).
+2026-12-26 10:28:58,981 WARNING sbs: ffmpeg ended (4294967295); restart in 3s
+2026-12-26 10:29:02,286 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:29:04,274 DEBUG sbs: ffmpeg: [h264 @ 000001cb9ca07780] Increasing reorder buffer to 2
+2026-12-26 10:29:04,276 DEBUG sbs: ffmpeg: [h264 @ 000001cb9c98c6c0] Increasing reorder buffer to 2
+2026-12-26 10:29:04,276 DEBUG sbs: ffmpeg: [h264 @ 000001cb9c98ca80] Increasing reorder buffer to 2
+2026-12-26 10:29:04,277 DEBUG sbs: ffmpeg: [h264 @ 000001cb9c38c740] Increasing reorder buffer to 2
+2026-12-26 10:29:04,280 DEBUG sbs: ffmpeg: [h264 @ 000001cb9c38e100] Increasing reorder buffer to 2
+2026-12-26 10:29:13,983 INFO started, pid 37328, 2 of 24 channels at a time
+2026-12-26 10:29:15,136 INFO abc: gate BYTES (5 segments, 6384160 bytes)
+2026-12-26 10:29:15,333 DEBUG abc: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:29:15,920 INFO sbs: gate BYTES (5 segments, 16066688 bytes)
+2026-12-26 10:29:16,105 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:29:18,042 DEBUG sbs: ffmpeg: [h264 @ 000001ca4863be80] Increasing reorder buffer to 2
+2026-12-26 10:29:18,045 DEBUG sbs: ffmpeg: [h264 @ 000001ca486d4f40] Increasing reorder buffer to 2
+2026-12-26 10:29:18,045 DEBUG sbs: ffmpeg: [h264 @ 000001ca486d5a80] Increasing reorder buffer to 2
+2026-12-26 10:29:18,046 DEBUG sbs: ffmpeg: [h264 @ 000001ca487cfa80] Increasing reorder buffer to 2
+2026-12-26 10:29:18,049 DEBUG sbs: ffmpeg: [h264 @ 000001ca487d1080] Increasing reorder buffer to 2
+2026-12-26 10:29:18,148 DEBUG sbs: ffmpeg: [mpegts @ 000001ca480a8bc0] PES packet size mismatch
+2026-12-26 10:29:18,148 DEBUG sbs: ffmpeg: [mpegts @ 000001ca480a8bc0] Packet corrupt (stream = 0, dts = 3597216494).
+2026-12-26 10:30:26,044 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 10:30:26,049 WARNING abc: stalled for 10s; restart in 3s
+2026-12-26 10:30:29,745 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:30:29,785 DEBUG abc: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:30:32,279 DEBUG sbs: ffmpeg: [h264 @ 0000019a768850c0] Increasing reorder buffer to 2
+2026-12-26 10:30:32,280 DEBUG sbs: ffmpeg: [h264 @ 0000019a76ea1a00] Increasing reorder buffer to 2
+2026-12-26 10:30:32,281 DEBUG sbs: ffmpeg: [h264 @ 0000019a76ea2180] Increasing reorder buffer to 2
+2026-12-26 10:30:32,286 DEBUG sbs: ffmpeg: [h264 @ 0000019a76fb1600] Increasing reorder buffer to 2
+2026-12-26 10:30:32,290 DEBUG sbs: ffmpeg: [h264 @ 0000019a76fb24c0] Increasing reorder buffer to 2
+2026-12-26 10:30:32,437 DEBUG sbs: ffmpeg: [mpegts @ 0000019a76da3040] PES packet size mismatch
+2026-12-26 10:30:32,437 DEBUG sbs: ffmpeg: [mpegts @ 0000019a76da3040] Packet corrupt (stream = 0, dts = 3604132334).
+2026-12-26 10:31:05,407 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 10:31:09,557 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 10:31:17,347 WARNING abc: stalled for 10s; restart in 3s
+2026-12-26 10:31:18,486 DEBUG sbs: ffmpeg: [h264 @ 000001cbfca06b00] Increasing reorder buffer to 2
+2026-12-26 10:31:18,546 DEBUG sbs: ffmpeg: [h264 @ 000001cbfbf08a40] Increasing reorder buffer to 2
+2026-12-26 10:31:18,559 DEBUG sbs: ffmpeg: [h264 @ 000001cbfbf07f40] Increasing reorder buffer to 2
+2026-12-26 10:31:18,603 DEBUG sbs: ffmpeg: [h264 @ 000001cbfcbdcbc0] Increasing reorder buffer to 2
+2026-12-26 10:31:18,643 DEBUG sbs: ffmpeg: [h264 @ 000001cbfcbdc440] Increasing reorder buffer to 2
+2026-12-26 10:31:20,904 DEBUG abc: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 11:01:41,830 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 11:01:45,067 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 11:01:46,968 DEBUG sbs: ffmpeg: [h264 @ 0000017d331c3600] Increasing reorder buffer to 2
+2026-12-26 11:01:46,970 DEBUG sbs: ffmpeg: [h264 @ 0000017d3327b5c0] Increasing reorder buffer to 2
+2026-12-26 11:01:46,970 DEBUG sbs: ffmpeg: [h264 @ 0000017d3327c0c0] Increasing reorder buffer to 2
+2026-12-26 11:01:46,971 DEBUG sbs: ffmpeg: [h264 @ 0000017d3331ab40] Increasing reorder buffer to 2
+2026-12-26 11:01:46,974 DEBUG sbs: ffmpeg: [h264 @ 0000017d3331ba00] Increasing reorder buffer to 2
+2026-12-26 11:01:47,081 DEBUG sbs: ffmpeg: [mpegts @ 0000017d331e0340] PES packet size mismatch
+2026-12-26 11:01:47,082 DEBUG sbs: ffmpeg: [mpegts @ 0000017d331e0340] Packet corrupt (stream = 0, dts = 3772900334).
+2026-12-26 11:14:23,125 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 11:14:26,437 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 11:14:28,514 DEBUG sbs: ffmpeg: [h264 @ 0000027cf8b19d00] Increasing reorder buffer to 2
+2026-12-26 11:14:28,516 DEBUG sbs: ffmpeg: [h264 @ 0000027cf8b75fc0] Increasing reorder buffer to 2
+2026-12-26 11:14:28,517 DEBUG sbs: ffmpeg: [h264 @ 0000027cf8b75c00] Increasing reorder buffer to 2
+2026-12-26 11:14:28,517 DEBUG sbs: ffmpeg: [h264 @ 0000027cf886d100] Increasing reorder buffer to 2
+2026-12-26 11:14:28,519 DEBUG sbs: ffmpeg: [h264 @ 0000027cf886ac00] Increasing reorder buffer to 2
+2026-12-26 11:14:28,601 DEBUG sbs: ffmpeg: [mpegts @ 0000027cf8a37040] PES packet size mismatch
+2026-12-26 11:14:28,601 DEBUG sbs: ffmpeg: [mpegts @ 0000027cf8a37040] Packet corrupt (stream = 0, dts = 3841442414).
+2026-12-26 11:14:44,763 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 11:14:47,966 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 11:14:49,949 DEBUG sbs: ffmpeg: [h264 @ 000002617fb49fc0] Increasing reorder buffer to 2
+2026-12-26 11:14:49,954 DEBUG sbs: ffmpeg: [h264 @ 000002617fc6f080] Increasing reorder buffer to 2
+2026-12-26 11:14:49,955 DEBUG sbs: ffmpeg: [h264 @ 000002617fc6ff40] Increasing reorder buffer to 2
+2026-12-26 11:14:49,957 DEBUG sbs: ffmpeg: [h264 @ 000002617fb5c640] Increasing reorder buffer to 2
+2026-12-26 11:14:49,959 DEBUG sbs: ffmpeg: [h264 @ 000002617fb5e040] Increasing reorder buffer to 2
+2026-12-26 11:26:21,006 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 11:26:24,231 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 11:26:26,218 DEBUG sbs: ffmpeg: [h264 @ 0000025581a138c0] Increasing reorder buffer to 2
+2026-12-26 11:26:26,219 DEBUG sbs: ffmpeg: [h264 @ 00000255821b8f40] Increasing reorder buffer to 2
+2026-12-26 11:26:26,220 DEBUG sbs: ffmpeg: [h264 @ 00000255821b9a80] Increasing reorder buffer to 2
+2026-12-26 11:26:26,221 DEBUG sbs: ffmpeg: [h264 @ 0000025581e71100] Increasing reorder buffer to 2
+2026-12-26 11:26:26,224 DEBUG sbs: ffmpeg: [h264 @ 0000025581e70980] Increasing reorder buffer to 2
+2026-12-26 11:26:26,311 DEBUG sbs: ffmpeg: [mpegts @ 00000255820e8ac0] PES packet size mismatch
+2026-12-26 11:26:26,311 DEBUG sbs: ffmpeg: [mpegts @ 00000255820e8ac0] Packet corrupt (stream = 0, dts = 3905956334).
+2026-12-26 11:54:17,770 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 11:54:20,956 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 11:54:22,836 DEBUG sbs: ffmpeg: [h264 @ 0000021692788140] Increasing reorder buffer to 2
+2026-12-26 11:54:22,838 DEBUG sbs: ffmpeg: [h264 @ 0000021692e72640] Increasing reorder buffer to 2
+2026-12-26 11:54:22,838 DEBUG sbs: ffmpeg: [h264 @ 0000021692e72a00] Increasing reorder buffer to 2
+2026-12-26 11:54:22,840 DEBUG sbs: ffmpeg: [h264 @ 0000021692fbd240] Increasing reorder buffer to 2
+2026-12-26 11:54:22,842 DEBUG sbs: ffmpeg: [h264 @ 0000021692fbd600] Increasing reorder buffer to 2
+2026-12-26 11:54:22,972 DEBUG sbs: ffmpeg: [mpegts @ 00000216928be480] PES packet size mismatch
+2026-12-26 11:54:22,972 DEBUG sbs: ffmpeg: [mpegts @ 00000216928be480] Packet corrupt (stream = 0, dts = 4056868334).
+2026-12-26 11:56:13,577 WARNING abc: stalled for 10s; restart in 3s
+2026-12-26 11:56:16,904 DEBUG abc: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 12:12:58,757 WARNING sbs: stalled for 10s; restart in 3s
+2026-12-26 12:13:02,105 DEBUG sbs: ffmpeg: mime type is not rfc8216 compliant
+2026-12-26 12:13:04,470 DEBUG sbs: ffmpeg: [h264 @ 000001bd081e6c00] Increasing reorder buffer to 2
+2026-12-26 12:13:04,473 DEBUG sbs: ffmpeg: [h264 @ 000001bd081f79c0] Increasing reorder buffer to 2
+2026-12-26 12:13:04,475 DEBUG sbs: ffmpeg: [h264 @ 000001bd081f6380] Increasing reorder buffer to 2
+2026-12-26 12:13:04,477 DEBUG sbs: ffmpeg: [h264 @ 000001bd07f37f80] Increasing reorder buffer to 2

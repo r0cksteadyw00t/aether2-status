@@ -1,0 +1,25 @@
+{
+ "written": "2026-12-26T12:17:46+1100",
+ "pid": 37328,
+ "bound": [
+  "abc",
+  "sbs"
+ ],
+ "running": [
+  {
+   "name": "abc",
+   "state": "copying",
+   "detail": "stalled for 10s",
+   "restarts": 3,
+   "clean_seconds": 1286
+  },
+  {
+   "name": "sbs",
+   "state": "copying",
+   "detail": "stalled for 10s",
+   "restarts": 8,
+   "clean_seconds": 281
+  }
+ ],
+ "given_up": {}
+}
