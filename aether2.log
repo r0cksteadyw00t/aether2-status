@@ -1210,3 +1210,63 @@
 2026-12-26 14:54:00,704 INFO 10-comedy: BACKOFF, restarts 7, last error: stalled for 10s
 2026-12-26 14:54:03,717 INFO 10-comedy: STARTING, restarts 7, last error: stalled for 10s
 2026-12-26 14:54:05,644 INFO gate BYTES for https://i.mjh.nz/.r/10peach-nsw.m3u8 (5 segments, 5501488 bytes)
+2026-12-26 14:54:05,726 INFO 10-comedy: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-26 14:54:56,099 INFO 9gem: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 14:54:59,108 INFO 9gem: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 14:54:59,648 INFO gate BYTES for https://i.mjh.nz/.r/gem-nsw.m3u8 (5 segments, 33702384 bytes)
+2026-12-26 14:55:00,111 INFO 9gem: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 14:55:01,115 INFO 9go: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 14:55:04,124 INFO 9go: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 14:55:04,633 INFO gate BYTES for https://i.mjh.nz/.r/go-nsw.m3u8 (5 segments, 23204652 bytes)
+2026-12-26 14:55:05,129 INFO 9go: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 14:55:11,177 INFO ten: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 14:55:14,187 INFO ten: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 14:55:14,761 INFO gate BYTES for https://i.mjh.nz/.r/10-nsw.m3u8 (5 segments, 7240128 bytes)
+2026-12-26 14:55:15,190 INFO ten: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 14:56:15,628 INFO sbs-food: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 14:56:18,663 INFO sbs-food: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 14:56:19,204 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 8534656 bytes)
+2026-12-26 14:56:19,666 INFO sbs-food: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 14:56:37,799 INFO sbs-food: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 14:56:40,577 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 9202432 bytes)
+2026-12-26 14:56:40,811 INFO sbs-food: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-26 14:57:13,001 INFO 9rush: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 14:57:16,017 INFO 9rush: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 14:57:17,209 INFO gate BYTES for https://i.mjh.nz/.r/rush-nsw.m3u8 (5 segments, 23335124 bytes)
+2026-12-26 14:57:18,024 INFO 9rush: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 14:58:15,412 INFO ten: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 14:59:15,823 INFO sbs-food: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 14:59:18,835 INFO sbs-food: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 14:59:18,836 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 6453328 bytes)
+2026-12-26 14:59:19,838 INFO sbs-food: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 14:59:58,121 INFO 9gem: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 15:00:01,133 INFO 9gem: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 15:00:02,945 INFO gate BYTES for https://i.mjh.nz/.r/gem-nsw.m3u8 (5 segments, 36706248 bytes)
+2026-12-26 15:00:03,143 INFO 9gem: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 15:00:33,315 INFO sbs: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 15:00:36,237 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 15666624 bytes)
+2026-12-26 15:00:36,325 INFO sbs: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-26 15:00:50,393 INFO 7bravo: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 15:00:53,405 INFO 7bravo: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 15:01:05,482 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2151168 bytes)
+2026-12-26 15:01:06,461 INFO 7bravo: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 15:01:26,619 INFO sbs: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 15:01:29,632 INFO sbs: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 15:01:30,572 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 14291968 bytes)
+2026-12-26 15:01:30,636 INFO sbs: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 15:02:08,889 INFO 9go: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 15:02:46,149 INFO 10-comedy: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 15:02:49,158 INFO 10-comedy: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 15:02:51,346 INFO gate BYTES for https://i.mjh.nz/.r/10peach-nsw.m3u8 (5 segments, 6301808 bytes)
+2026-12-26 15:02:52,177 INFO 10-comedy: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-26 15:03:22,355 INFO 10-comedy: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-26 15:03:25,366 INFO 10-comedy: STARTING, restarts 9, last error: stalled for 10s
+2026-12-26 15:03:26,469 INFO gate BYTES for https://i.mjh.nz/.r/10peach-nsw.m3u8 (5 segments, 4270656 bytes)
+2026-12-26 15:03:27,393 INFO 10-comedy: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-26 15:04:03,738 INFO sbs: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 15:04:06,749 INFO sbs: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 15:04:07,300 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 16638208 bytes)
+2026-12-26 15:04:07,752 INFO sbs: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 15:04:25,822 INFO sbs: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-26 15:04:28,831 INFO sbs: STARTING, restarts 6, last error: stalled for 10s
+2026-12-26 15:04:29,485 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 15588416 bytes)
