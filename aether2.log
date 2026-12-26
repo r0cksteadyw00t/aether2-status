@@ -401,3 +401,4 @@
 2026-12-26 13:04:17,469 INFO nitv: BACKOFF, restarts 2, last error: stalled for 10s
 2026-12-26 13:04:21,689 INFO nitv: STARTING, restarts 2, last error: stalled for 10s
 2026-12-26 13:04:38,415 INFO gate THROTTLED for https://i.mjh.nz/.r/sbs-5nsw.m3u8 (5 segments, 15735808 bytes)
+2026-12-26 13:07:28,723 INFO nitv: FAILED, restarts 2, last error: gate: THROTTLED
