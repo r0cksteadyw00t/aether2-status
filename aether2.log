@@ -1496,3 +1496,6 @@
 2026-12-26 16:08:55,224 INFO sbs: FAILED, restarts 10, last error: stalled for 10s
 2026-12-26 16:13:55,348 INFO 7two: FAILED, restarts 10, last error: stalled for 10s
 2026-12-26 16:20:24,832 INFO 7bravo: FAILED, restarts 10, last error: stalled for 10s
+2026-12-26 18:19:10,933 INFO abc-kids: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 18:19:13,947 INFO abc-kids: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 18:19:14,099 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 4831280 bytes)
