@@ -387,3 +387,13 @@
 2026-12-26 12:41:55,633 INFO 10-drama: RUNNING, restarts 1, last error: stalled for 10s
 2026-12-26 12:41:55,633 INFO 10-comedy: STARTING, restarts 1, last error: stalled for 10s
 2026-12-26 12:41:58,562 INFO gate BYTES for https://i.mjh.nz/.r/10peach-nsw.m3u8 (5 segments, 5478368 bytes)
+2026-12-26 12:42:58,394 INFO 10-comedy: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 12:46:01,010 INFO 7mate: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 12:46:20,690 INFO gate THROTTLED for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 15363600 bytes)
+2026-12-26 12:49:36,153 INFO 7mate: FAILED, restarts 1, last error: gate: THROTTLED
+2026-12-26 12:50:33,629 INFO 7two: BACKOFF, restarts 1, last error: ffmpeg ended (0)
+2026-12-26 12:50:39,605 INFO 7two: STARTING, restarts 1, last error: ffmpeg ended (0)
+2026-12-26 12:50:54,806 INFO gate THROTTLED for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 13542064 bytes)
+2026-12-26 12:52:39,199 INFO seven: STARTING, restarts 1, last error: ffmpeg ended (0)
+2026-12-26 12:52:39,200 INFO 7two: FAILED, restarts 1, last error: gate: THROTTLED
+2026-12-26 12:53:00,373 INFO gate THROTTLED for https://i.mjh.nz/.r/seven-syd.m3u8 (5 segments, 16404736 bytes)
