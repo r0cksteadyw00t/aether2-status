@@ -1,5 +1,5 @@
 {
- "written": "2026-12-26T14:17:26+1100",
+ "written": "2026-12-26T14:24:32+1100",
  "pid": 16780,
  "bound": [],
  "channels": {
@@ -8,110 +8,110 @@
    "pid": 30324,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "sbs": {
    "state": "RUNNING",
-   "pid": 31000,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 367
+   "pid": 5364,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 222
   },
   "seven": {
    "state": "RUNNING",
    "pid": 27612,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 86
+   "clean_seconds": 512
   },
   "nine": {
    "state": "RUNNING",
-   "pid": 5416,
-   "restarts": 1,
+   "pid": 18900,
+   "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 285
+   "clean_seconds": 25
   },
   "ten": {
    "state": "RUNNING",
-   "pid": 13572,
-   "restarts": 1,
+   "pid": 29956,
+   "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 195
+   "clean_seconds": 0
   },
   "abc-news": {
    "state": "RUNNING",
    "pid": 19276,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "7mate": {
    "state": "RUNNING",
-   "pid": 4856,
-   "restarts": 1,
+   "pid": 23332,
+   "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 218
+   "clean_seconds": 140
   },
   "7two": {
    "state": "RUNNING",
    "pid": 31652,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "7flix": {
    "state": "RUNNING",
-   "pid": 2152,
-   "restarts": 3,
+   "pid": 17868,
+   "restarts": 6,
    "last_error": "stalled for 10s",
-   "clean_seconds": 0
+   "clean_seconds": 11
   },
   "7bravo": {
    "state": "RUNNING",
    "pid": 13652,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "9gem": {
    "state": "RUNNING",
    "pid": 2288,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "9go": {
    "state": "RUNNING",
-   "pid": 23000,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 367
+   "pid": 6920,
+   "restarts": 2,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 115
   },
   "9life": {
    "state": "RUNNING",
    "pid": 2884,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "9rush": {
    "state": "RUNNING",
-   "pid": 29020,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 367
+   "pid": 12028,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 384
   },
   "10-drama": {
    "state": "RUNNING",
    "pid": 32132,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 160
+   "clean_seconds": 586
   },
   "10-comedy": {
    "state": "RUNNING",
-   "pid": 6256,
-   "restarts": 2,
+   "pid": 14816,
+   "restarts": 3,
    "last_error": "stalled for 10s",
    "clean_seconds": 0
   },
@@ -120,56 +120,56 @@
    "pid": 19644,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 7504,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "abc-family": {
    "state": "RUNNING",
    "pid": 14976,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 13632,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 367
+   "clean_seconds": 793
   },
   "sbs-2": {
    "state": "RUNNING",
    "pid": 24200,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 30
+   "clean_seconds": 456
   },
   "sbs-food": {
    "state": "RUNNING",
    "pid": 14168,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 361
+   "clean_seconds": 787
   },
   "sbs-world-movies": {
    "state": "RUNNING",
    "pid": 16952,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 360
+   "clean_seconds": 786
   },
   "nitv": {
    "state": "RUNNING",
    "pid": 29224,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 363
+   "clean_seconds": 789
   }
  }
 }

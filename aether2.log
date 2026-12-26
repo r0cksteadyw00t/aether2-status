@@ -886,3 +886,58 @@
 2026-12-26 14:17:08,288 INFO 7flix: BACKOFF, restarts 3, last error: stalled for 10s
 2026-12-26 14:17:11,303 INFO 7flix: STARTING, restarts 3, last error: stalled for 10s
 2026-12-26 14:17:20,280 INFO gate BYTES for https://i.mjh.nz/.r/7flix-syd.m3u8 (5 segments, 5474624 bytes)
+2026-12-26 14:17:20,334 INFO 7flix: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-26 14:18:00,611 INFO 9rush: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 14:18:03,627 INFO 9rush: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 14:18:04,940 INFO gate BYTES for https://i.mjh.nz/.r/rush-nsw.m3u8 (5 segments, 23059892 bytes)
+2026-12-26 14:18:05,641 INFO 9rush: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 14:18:51,028 INFO nine: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 14:18:54,041 INFO nine: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 14:18:55,363 INFO gate BYTES for https://i.mjh.nz/.r/channel-9-nsw.m3u8 (5 segments, 35801216 bytes)
+2026-12-26 14:18:56,046 INFO nine: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 14:19:01,059 INFO ten: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 14:19:04,074 INFO ten: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 14:19:06,133 INFO gate BYTES for https://i.mjh.nz/.r/10-nsw.m3u8 (5 segments, 11838048 bytes)
+2026-12-26 14:19:07,087 INFO ten: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 14:19:17,153 INFO 7flix: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 14:19:20,161 INFO 7flix: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 14:19:24,527 INFO gate BYTES for https://i.mjh.nz/.r/7flix-syd.m3u8 (5 segments, 6407840 bytes)
+2026-12-26 14:19:25,178 INFO 7flix: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 14:19:44,320 INFO 9go: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 14:19:47,331 INFO 9go: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 14:19:47,668 INFO gate BYTES for https://i.mjh.nz/.r/go-nsw.m3u8 (5 segments, 21444972 bytes)
+2026-12-26 14:19:48,337 INFO 9go: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 14:20:39,904 INFO sbs: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 14:20:42,861 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 13115840 bytes)
+2026-12-26 14:20:42,915 INFO sbs: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 14:21:48,360 INFO 7mate: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 14:21:51,370 INFO 7mate: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 14:21:56,430 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 16169760 bytes)
+2026-12-26 14:21:57,396 INFO 7mate: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 14:22:20,538 INFO nine: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 14:22:23,545 INFO nine: STARTING, restarts 3, last error: stalled for 10s
+2026-12-26 14:22:23,954 INFO gate BYTES for https://i.mjh.nz/.r/channel-9-nsw.m3u8 (5 segments, 27537300 bytes)
+2026-12-26 14:22:24,548 INFO nine: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-26 14:22:29,589 INFO 9go: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 14:22:32,657 INFO 9go: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 14:22:34,052 INFO gate BYTES for https://i.mjh.nz/.r/go-nsw.m3u8 (5 segments, 21772468 bytes)
+2026-12-26 14:22:34,661 INFO 9go: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 14:23:02,811 INFO nine: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 14:23:05,822 INFO nine: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 14:23:07,109 INFO gate BYTES for https://i.mjh.nz/.r/channel-9-nsw.m3u8 (5 segments, 31268348 bytes)
+2026-12-26 14:23:07,829 INFO nine: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 14:23:10,839 INFO 7flix: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 14:23:13,846 INFO 7flix: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 14:23:18,419 INFO gate BYTES for https://i.mjh.nz/.r/7flix-syd.m3u8 (5 segments, 6329088 bytes)
+2026-12-26 14:23:18,866 INFO 7flix: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 14:23:53,160 INFO nine: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 14:23:56,171 INFO nine: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 14:23:56,615 INFO gate BYTES for https://i.mjh.nz/.r/channel-9-nsw.m3u8 (5 segments, 25424932 bytes)
+2026-12-26 14:23:57,175 INFO nine: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 14:23:57,175 INFO 7flix: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-26 14:24:00,185 INFO 7flix: STARTING, restarts 6, last error: stalled for 10s
+2026-12-26 14:24:06,405 INFO gate BYTES for https://i.mjh.nz/.r/7flix-syd.m3u8 (5 segments, 5318192 bytes)
+2026-12-26 14:24:07,219 INFO 7flix: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-26 14:24:07,220 INFO 10-comedy: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 14:24:10,229 INFO 10-comedy: STARTING, restarts 3, last error: stalled for 10s
+2026-12-26 14:24:11,888 INFO gate BYTES for https://i.mjh.nz/.r/10peach-nsw.m3u8 (5 segments, 7328480 bytes)
