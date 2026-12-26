@@ -100,3 +100,70 @@
 2026-12-26 12:13:04,473 DEBUG sbs: ffmpeg: [h264 @ 000001bd081f79c0] Increasing reorder buffer to 2
 2026-12-26 12:13:04,475 DEBUG sbs: ffmpeg: [h264 @ 000001bd081f6380] Increasing reorder buffer to 2
 2026-12-26 12:13:04,477 DEBUG sbs: ffmpeg: [h264 @ 000001bd07f37f80] Increasing reorder buffer to 2
+2026-12-26 12:13:04,480 DEBUG sbs: ffmpeg: [h264 @ 000001bd07f38700] Increasing reorder buffer to 2
+2026-12-26 12:22:31,742 INFO started, pid 33892, 24 of 24 channels at a time
+2026-12-26 12:22:31,742 INFO abc: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,742 INFO sbs: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO seven: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO nine: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO ten: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO abc-news: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO 7mate: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO 7two: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO 7flix: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,743 INFO 7bravo: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO 9gem: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO 9go: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO 9life: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO 9rush: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO 10-drama: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO 10-comedy: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,744 INFO nickelodeon: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO abc-kids: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO abc-family: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO abc-entertains: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO sbs-2: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO sbs-food: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO sbs-world-movies: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:31,745 INFO nitv: BACKOFF, restarts 0, last error: None
+2026-12-26 12:22:32,748 INFO abc: STARTING, restarts 0, last error: None
+2026-12-26 12:22:32,917 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 9846160 bytes)
+2026-12-26 12:22:33,738 INFO gate BYTES for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 17173632 bytes)
+2026-12-26 12:22:33,751 INFO abc: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:33,751 INFO sbs: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:33,751 INFO seven: STARTING, restarts 0, last error: None
+2026-12-26 12:22:39,133 INFO gate BYTES for https://i.mjh.nz/.r/seven-syd.m3u8 (5 segments, 16174640 bytes)
+2026-12-26 12:22:39,768 INFO seven: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:39,768 INFO nine: STARTING, restarts 0, last error: None
+2026-12-26 12:22:40,329 INFO gate BYTES for https://i.mjh.nz/.r/channel-9-nsw.m3u8 (5 segments, 30033000 bytes)
+2026-12-26 12:22:40,773 INFO nine: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:40,774 INFO ten: STARTING, restarts 0, last error: None
+2026-12-26 12:22:42,582 INFO gate BYTES for https://i.mjh.nz/.r/10-nsw.m3u8 (5 segments, 5155760 bytes)
+2026-12-26 12:22:42,780 INFO ten: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:42,780 INFO abc-news: STARTING, restarts 0, last error: None
+2026-12-26 12:22:43,355 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 10335152 bytes)
+2026-12-26 12:22:43,786 INFO abc-news: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:43,786 INFO 7mate: STARTING, restarts 0, last error: None
+2026-12-26 12:22:52,020 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 15646720 bytes)
+2026-12-26 12:22:52,964 INFO 7mate: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:52,968 INFO 7two: STARTING, restarts 0, last error: None
+2026-12-26 12:22:57,592 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 15498384 bytes)
+2026-12-26 12:22:58,078 INFO 7two: RUNNING, restarts 0, last error: None
+2026-12-26 12:22:58,079 INFO 7flix: STARTING, restarts 0, last error: None
+2026-12-26 12:23:03,042 INFO gate BYTES for https://i.mjh.nz/.r/7flix-syd.m3u8 (5 segments, 6047440 bytes)
+2026-12-26 12:23:03,225 INFO 7flix: RUNNING, restarts 0, last error: None
+2026-12-26 12:23:03,225 INFO 7bravo: STARTING, restarts 0, last error: None
+2026-12-26 12:23:09,101 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3483120 bytes)
+2026-12-26 12:23:09,973 INFO 7bravo: RUNNING, restarts 0, last error: None
+2026-12-26 12:23:09,973 INFO 9gem: STARTING, restarts 0, last error: None
+2026-12-26 12:23:10,788 INFO gate BYTES for https://i.mjh.nz/.r/gem-nsw.m3u8 (5 segments, 33646172 bytes)
+2026-12-26 12:23:10,980 INFO 9gem: RUNNING, restarts 0, last error: None
+2026-12-26 12:23:10,980 INFO 9go: STARTING, restarts 0, last error: None
+2026-12-26 12:23:11,849 INFO gate BYTES for https://i.mjh.nz/.r/go-nsw.m3u8 (5 segments, 23010260 bytes)
+2026-12-26 12:23:11,988 INFO 9go: RUNNING, restarts 0, last error: None
+2026-12-26 12:23:11,988 INFO 9life: STARTING, restarts 0, last error: None
+2026-12-26 12:23:13,070 INFO gate BYTES for https://i.mjh.nz/.r/life-nsw.m3u8 (5 segments, 22092820 bytes)
+2026-12-26 12:23:13,998 INFO 9life: RUNNING, restarts 0, last error: None
+2026-12-26 12:23:13,999 INFO 9rush: STARTING, restarts 0, last error: None
+2026-12-26 12:23:13,999 INFO gate BYTES for https://i.mjh.nz/.r/rush-nsw.m3u8 (5 segments, 16164428 bytes)
+2026-12-26 12:23:15,008 INFO 9rush: RUNNING, restarts 0, last error: None
