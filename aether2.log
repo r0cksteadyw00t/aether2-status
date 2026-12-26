@@ -376,3 +376,14 @@
 2026-12-26 12:35:38,175 INFO sbs-2: STARTING, restarts 1, last error: stalled for 10s
 2026-12-26 12:35:39,995 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 8835456 bytes)
 2026-12-26 12:35:41,857 INFO gate BYTES for https://i.mjh.nz/.r/sbs-4syd.m3u8 (5 segments, 9124224 bytes)
+2026-12-26 12:35:43,032 INFO gate BYTES for https://i.mjh.nz/.r/sbs-5nsw.m3u8 (5 segments, 9695744 bytes)
+2026-12-26 12:41:40,492 INFO 10-drama: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:40,496 INFO 10-comedy: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:40,496 INFO sbs-2: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:40,497 INFO sbs-food: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:40,497 INFO sbs-world-movies: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:40,498 INFO nitv: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:49,935 INFO gate BYTES for https://i.mjh.nz/.r/10bold-nsw.m3u8 (5 segments, 7111712 bytes)
+2026-12-26 12:41:55,633 INFO 10-drama: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:55,633 INFO 10-comedy: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 12:41:58,562 INFO gate BYTES for https://i.mjh.nz/.r/10peach-nsw.m3u8 (5 segments, 5478368 bytes)
