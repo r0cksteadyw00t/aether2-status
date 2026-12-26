@@ -402,3 +402,56 @@
 2026-12-26 13:04:21,689 INFO nitv: STARTING, restarts 2, last error: stalled for 10s
 2026-12-26 13:04:38,415 INFO gate THROTTLED for https://i.mjh.nz/.r/sbs-5nsw.m3u8 (5 segments, 15735808 bytes)
 2026-12-26 13:07:28,723 INFO nitv: FAILED, restarts 2, last error: gate: THROTTLED
+2026-12-26 13:28:26,435 INFO 7bravo: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 13:28:29,444 INFO 7bravo: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 13:28:46,957 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3515456 bytes)
+2026-12-26 13:28:47,659 INFO 7bravo: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-26 13:28:57,759 INFO 7bravo: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 13:28:57,759 INFO 9rush: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 13:29:00,797 INFO 7bravo: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 13:29:15,018 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3702720 bytes)
+2026-12-26 13:29:15,114 INFO 7bravo: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 13:29:15,114 INFO 9rush: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 13:29:30,556 INFO gate BYTES for https://i.mjh.nz/.r/rush-nsw.m3u8 (5 segments, 22669980 bytes)
+2026-12-26 13:29:31,196 INFO 7bravo: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 13:29:31,196 INFO 9rush: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 13:29:34,205 INFO 7bravo: STARTING, restarts 3, last error: stalled for 10s
+2026-12-26 13:29:46,948 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2725488 bytes)
+2026-12-26 13:29:47,258 INFO 7bravo: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-26 13:29:47,258 INFO 9rush: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 13:29:50,270 INFO 9rush: STARTING, restarts 3, last error: stalled for 10s
+2026-12-26 13:30:13,992 INFO gate THROTTLED for https://i.mjh.nz/.r/rush-nsw.m3u8 (segment still arriving after 20s)
+2026-12-26 13:30:14,494 INFO 7bravo: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-26 13:30:14,494 INFO 9rush: FAILED, restarts 3, last error: gate: THROTTLED
+2026-12-26 13:30:17,502 INFO 7bravo: STARTING, restarts 4, last error: stalled for 10s
+2026-12-26 13:30:31,223 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2992832 bytes)
+2026-12-26 13:30:31,624 INFO 7bravo: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-26 13:30:41,658 INFO 7bravo: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-26 13:30:44,669 INFO 7bravo: STARTING, restarts 5, last error: stalled for 10s
+2026-12-26 13:30:58,976 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3072352 bytes)
+2026-12-26 13:30:59,750 INFO 7bravo: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-26 13:31:09,822 INFO 7bravo: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-26 13:31:12,830 INFO 7bravo: STARTING, restarts 6, last error: stalled for 10s
+2026-12-26 13:31:27,966 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3643680 bytes)
+2026-12-26 13:31:28,895 INFO 7bravo: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-26 13:31:38,923 INFO 7bravo: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-26 13:31:41,934 INFO 7bravo: STARTING, restarts 7, last error: stalled for 10s
+2026-12-26 13:31:55,172 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3195104 bytes)
+2026-12-26 13:31:55,976 INFO 7bravo: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-26 13:32:05,335 INFO 7bravo: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-26 13:32:08,344 INFO 7bravo: STARTING, restarts 8, last error: stalled for 10s
+2026-12-26 13:32:35,139 INFO gate THROTTLED for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3148288 bytes)
+2026-12-26 13:32:35,425 INFO 7bravo: FAILED, restarts 8, last error: gate: THROTTLED
+2026-12-26 13:32:51,482 INFO sbs: BACKOFF, restarts 1, last error: stalled for 10s
+2026-12-26 13:32:54,492 INFO sbs: STARTING, restarts 1, last error: stalled for 10s
+2026-12-26 13:33:13,195 INFO gate THROTTLED for https://i.mjh.nz/.r/sbs-sbst.m3u8 (5 segments, 15943360 bytes)
+2026-12-26 13:33:13,614 INFO sbs: FAILED, restarts 1, last error: gate: THROTTLED
+2026-12-26 13:33:29,671 INFO 9gem: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-26 13:33:32,681 INFO 9gem: STARTING, restarts 2, last error: stalled for 10s
+2026-12-26 13:33:44,772 INFO gate BYTES for https://i.mjh.nz/.r/gem-nsw.m3u8 (5 segments, 25858648 bytes)
+2026-12-26 13:33:45,768 INFO 9gem: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-26 13:33:57,828 INFO 9gem: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-26 13:34:00,848 INFO 9gem: STARTING, restarts 3, last error: stalled for 10s
+2026-12-26 13:34:10,222 INFO gate BYTES for https://i.mjh.nz/.r/gem-nsw.m3u8 (5 segments, 33800708 bytes)
+2026-12-26 13:34:11,154 INFO 9gem: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-26 13:34:22,193 INFO 9gem: BACKOFF, restarts 4, last error: stalled for 10s
