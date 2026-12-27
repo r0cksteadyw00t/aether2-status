@@ -1,7 +1,9 @@
 {
- "written": "2026-12-27T14:44:31+1100",
+ "written": "2026-12-27T14:54:30+1100",
  "pid": 16780,
- "bound": [],
+ "bound": [
+  "abc-kids"
+ ],
  "channels": {
   "abc": {
    "state": "FAILED",
@@ -127,7 +129,7 @@
    "pid": 11976,
    "restarts": 9,
    "last_error": "stalled for 10s",
-   "clean_seconds": 375
+   "clean_seconds": 975
   },
   "abc-family": {
    "state": "FAILED",
