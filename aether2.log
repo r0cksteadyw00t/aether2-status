@@ -1959,3 +1959,56 @@
 2026-12-28 08:52:11,650 INFO nitv: BACKOFF, restarts 1, last error: stalled for 10s
 2026-12-28 08:52:14,660 INFO nitv: STARTING, restarts 1, last error: stalled for 10s
 2026-12-28 08:52:15,397 INFO gate BYTES for https://i.mjh.nz/.r/sbs-5nsw.m3u8 (5 segments, 12809024 bytes)
+2026-12-28 08:52:15,663 INFO nitv: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-28 09:02:15,060 INFO 7mate: STARTING, restarts 4, last error: stalled for 10s
+2026-12-28 09:02:15,060 INFO 7two: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-28 09:02:21,948 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 15357040 bytes)
+2026-12-28 09:02:36,535 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 15442960 bytes)
+2026-12-28 09:02:38,905 INFO 7mate: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-28 09:02:38,965 INFO 7two: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-28 09:07:19,271 INFO 7mate: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-28 09:07:19,315 INFO 7two: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-28 09:07:24,837 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 16313184 bytes)
+2026-12-28 09:07:34,971 INFO 7mate: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 09:07:35,514 INFO 7two: STARTING, restarts 5, last error: stalled for 10s
+2026-12-28 09:07:41,416 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 15975744 bytes)
+2026-12-28 09:07:47,883 INFO 7two: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 09:12:08,955 INFO seven: STARTING, restarts 7, last error: ffmpeg ended (0)
+2026-12-28 09:12:08,956 INFO ten: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-28 09:12:08,956 INFO 7mate: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-28 09:12:08,956 INFO 7two: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-28 09:12:16,429 INFO gate BYTES for https://i.mjh.nz/.r/seven-syd.m3u8 (5 segments, 8228064 bytes)
+2026-12-28 09:12:19,557 INFO seven: RUNNING, restarts 7, last error: ffmpeg ended (0)
+2026-12-28 09:12:19,647 INFO ten: STARTING, restarts 2, last error: stalled for 10s
+2026-12-28 09:12:20,991 INFO gate BYTES for https://i.mjh.nz/.r/10-nsw.m3u8 (5 segments, 8042320 bytes)
+2026-12-28 09:12:28,674 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 15425824 bytes)
+2026-12-28 09:12:45,624 INFO ten: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-28 09:12:53,513 INFO 7mate: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-28 09:12:53,616 INFO 7two: STARTING, restarts 6, last error: stalled for 10s
+2026-12-28 09:12:52,531 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 16052992 bytes)
+2026-12-28 09:15:37,974 INFO seven: STARTING, restarts 8, last error: stalled for 10s
+2026-12-28 09:15:47,590 INFO ten: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-28 09:15:47,590 INFO 7mate: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-28 09:15:47,590 INFO 7two: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-28 09:15:43,447 INFO gate BYTES for https://i.mjh.nz/.r/seven-syd.m3u8 (5 segments, 16211104 bytes)
+2026-12-28 09:15:51,892 INFO gate BYTES for https://i.mjh.nz/.r/10-nsw.m3u8 (5 segments, 9949008 bytes)
+2026-12-28 09:16:00,726 INFO seven: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-28 09:16:00,839 INFO ten: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-28 09:16:00,859 INFO 7mate: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 09:16:07,998 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 16209600 bytes)
+2026-12-28 09:16:26,470 INFO 7mate: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 09:16:26,470 INFO 7two: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 09:16:32,461 INFO gate BYTES for https://i.mjh.nz/.r/7two-syd.m3u8 (5 segments, 16324864 bytes)
+2026-12-28 09:16:45,140 INFO 7two: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 09:21:42,444 INFO seven: STARTING, restarts 9, last error: stalled for 10s
+2026-12-28 09:21:42,445 INFO ten: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-28 09:21:42,445 INFO 7mate: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-28 09:21:42,445 INFO 7two: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-28 09:21:49,117 INFO gate BYTES for https://i.mjh.nz/.r/seven-syd.m3u8 (5 segments, 12810560 bytes)
+2026-12-28 09:21:52,548 INFO gate BYTES for https://i.mjh.nz/.r/10-nsw.m3u8 (5 segments, 7166608 bytes)
+2026-12-28 09:21:59,529 INFO seven: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-28 09:21:59,529 INFO ten: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-28 09:21:59,529 INFO 7mate: STARTING, restarts 8, last error: stalled for 10s
+2026-12-28 09:22:06,876 INFO gate BYTES for https://i.mjh.nz/.r/7mate-syd.m3u8 (5 segments, 15645424 bytes)
+2026-12-28 09:22:46,365 INFO 7mate: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-28 09:22:46,365 INFO 7two: STARTING, restarts 8, last error: stalled for 10s
