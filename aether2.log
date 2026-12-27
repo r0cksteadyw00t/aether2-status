@@ -1560,3 +1560,6 @@
 2026-12-27 12:17:22,810 INFO abc-news: STARTING, restarts 4, last error: stalled for 10s
 2026-12-27 12:17:37,725 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 7935328 bytes)
 2026-12-27 12:17:37,970 INFO abc-news: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-27 13:04:42,386 INFO nickelodeon: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-27 13:04:45,394 INFO nickelodeon: STARTING, restarts 5, last error: stalled for 10s
+2026-12-27 13:04:46,475 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6532304 bytes)
