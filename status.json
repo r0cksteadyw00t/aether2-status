@@ -1,5 +1,5 @@
 {
- "written": "2026-12-27T14:24:31+1100",
+ "written": "2026-12-27T14:34:30+1100",
  "pid": 16780,
  "bound": [],
  "channels": {
@@ -120,14 +120,14 @@
    "pid": 27780,
    "restarts": 9,
    "last_error": "gate: SUSPECT",
-   "clean_seconds": 89
+   "clean_seconds": 689
   },
   "abc-kids": {
    "state": "RUNNING",
-   "pid": 33912,
-   "restarts": 7,
-   "last_error": "ffmpeg ended (4294967158)",
-   "clean_seconds": 90
+   "pid": 33044,
+   "restarts": 8,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 106
   },
   "abc-family": {
    "state": "FAILED",

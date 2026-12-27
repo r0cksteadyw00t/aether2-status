@@ -1643,3 +1643,6 @@
 2026-12-27 14:22:56,627 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 3309408 bytes)
 2026-12-27 14:22:57,442 INFO abc-kids: RUNNING, restarts 7, last error: ffmpeg ended (4294967158)
 2026-12-27 14:23:00,386 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6488672 bytes)
+2026-12-27 14:23:00,478 INFO nickelodeon: RUNNING, restarts 9, last error: gate: SUSPECT
+2026-12-27 14:32:39,309 INFO abc-kids: BACKOFF, restarts 8, last error: stalled for 10s
+2026-12-27 14:32:42,147 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 3635776 bytes)
