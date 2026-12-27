@@ -1559,3 +1559,4 @@
 2026-12-27 12:17:19,802 INFO abc-news: BACKOFF, restarts 4, last error: stalled for 10s
 2026-12-27 12:17:22,810 INFO abc-news: STARTING, restarts 4, last error: stalled for 10s
 2026-12-27 12:17:37,725 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 7935328 bytes)
+2026-12-27 12:17:37,970 INFO abc-news: RUNNING, restarts 4, last error: stalled for 10s
