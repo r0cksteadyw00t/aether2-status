@@ -1,14 +1,19 @@
 {
- "written": "2026-12-27T11:14:30+1100",
+ "written": "2026-12-27T11:24:30+1100",
  "pid": 16780,
- "bound": [],
+ "bound": [
+  "abc",
+  "abc-kids",
+  "abc-news",
+  "nickelodeon"
+ ],
  "channels": {
   "abc": {
    "state": "RUNNING",
    "pid": 33260,
    "restarts": 1,
    "last_error": "gate: SUSPECT",
-   "clean_seconds": 460
+   "clean_seconds": 1060
   },
   "sbs": {
    "state": "FAILED",
@@ -43,7 +48,7 @@
    "pid": 27716,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 459
+   "clean_seconds": 1059
   },
   "7mate": {
    "state": "FAILED",
@@ -120,14 +125,14 @@
    "pid": 33728,
    "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 451
+   "clean_seconds": 1051
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 31120,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 458
+   "clean_seconds": 1058
   },
   "abc-family": {
    "state": "FAILED",
