@@ -1571,3 +1571,17 @@
 2026-12-27 13:50:33,319 INFO abc-news: BACKOFF, restarts 5, last error: stalled for 10s
 2026-12-27 13:50:36,331 INFO abc-news: STARTING, restarts 5, last error: stalled for 10s
 2026-12-27 13:50:36,402 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 4085472 bytes)
+2026-12-27 13:50:37,336 INFO abc-news: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-27 13:55:54,959 INFO abc: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-27 13:55:57,968 INFO abc: STARTING, restarts 3, last error: stalled for 10s
+2026-12-27 13:56:08,849 INFO gate SUSPECT for https://c.mjh.nz/abc-nsw.m3u8 (control http://www.msftconnecttest.com/connecttest.txt: ConnectError)
+2026-12-27 13:56:09,012 INFO abc: BACKOFF, restarts 3, last error: gate: SUSPECT
+2026-12-27 13:56:09,013 INFO nickelodeon: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-27 13:56:09,013 INFO abc-kids: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-27 13:56:12,021 INFO abc: STARTING, restarts 3, last error: gate: SUSPECT
+2026-12-27 13:56:28,745 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 8389568 bytes)
+2026-12-27 13:56:29,127 INFO abc: RUNNING, restarts 3, last error: gate: SUSPECT
+2026-12-27 13:56:29,127 INFO nickelodeon: STARTING, restarts 6, last error: stalled for 10s
+2026-12-27 13:56:31,162 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6447680 bytes)
+2026-12-27 13:56:31,735 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 3594224 bytes)
+2026-12-27 13:56:32,146 INFO nickelodeon: RUNNING, restarts 6, last error: stalled for 10s
