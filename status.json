@@ -1,175 +1,183 @@
 {
- "written": "2026-12-28T08:34:46+1100",
+ "written": "2026-12-28T08:44:32+1100",
  "pid": 32820,
- "bound": [],
+ "bound": [
+  "7flix",
+  "abc-entertains",
+  "abc-news",
+  "nickelodeon",
+  "nine",
+  "nitv",
+  "ten"
+ ],
  "channels": {
   "abc": {
    "state": "RUNNING",
    "pid": 7312,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 20
+   "clean_seconds": 606
   },
   "sbs": {
    "state": "RUNNING",
-   "pid": 16764,
-   "restarts": 1,
+   "pid": 23424,
+   "restarts": 4,
    "last_error": "stalled for 10s",
-   "clean_seconds": 169
+   "clean_seconds": 130
   },
   "seven": {
    "state": "RUNNING",
-   "pid": 5160,
-   "restarts": 4,
+   "pid": 30092,
+   "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 150
+   "clean_seconds": 238
   },
   "nine": {
    "state": "RUNNING",
    "pid": 34216,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 325
+   "clean_seconds": 911
   },
   "ten": {
    "state": "RUNNING",
    "pid": 33164,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 360
+   "clean_seconds": 946
   },
   "abc-news": {
    "state": "RUNNING",
    "pid": 24948,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 427
+   "clean_seconds": 1013
   },
   "7mate": {
    "state": "RUNNING",
-   "pid": 26900,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 427
-  },
-  "7two": {
-   "state": "STARTING",
-   "pid": null,
+   "pid": 32608,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 0
+   "clean_seconds": 118
+  },
+  "7two": {
+   "state": "RUNNING",
+   "pid": 16972,
+   "restarts": 2,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 552
   },
   "7flix": {
    "state": "RUNNING",
    "pid": 20172,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 384
+   "clean_seconds": 970
   },
   "7bravo": {
    "state": "RUNNING",
    "pid": 10640,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 206
+   "clean_seconds": 792
   },
   "9gem": {
    "state": "RUNNING",
-   "pid": 30292,
-   "restarts": 2,
+   "pid": 15376,
+   "restarts": 4,
    "last_error": "stalled for 10s",
-   "clean_seconds": 170
+   "clean_seconds": 473
   },
   "9go": {
    "state": "RUNNING",
-   "pid": 29836,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 427
+   "pid": 16192,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 188
   },
   "9life": {
    "state": "RUNNING",
-   "pid": 19552,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 427
+   "pid": 31048,
+   "restarts": 3,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 31
   },
   "9rush": {
    "state": "RUNNING",
    "pid": 32956,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 253
+   "clean_seconds": 839
   },
   "10-drama": {
-   "state": "RUNNING",
-   "pid": 8964,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 142
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 1,
+   "last_error": "gate: THROTTLED",
+   "clean_seconds": 0
   },
   "10-comedy": {
    "state": "RUNNING",
-   "pid": 1496,
-   "restarts": 1,
+   "pid": 31772,
+   "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 0
+   "clean_seconds": 80
   },
   "nickelodeon": {
    "state": "RUNNING",
    "pid": 3596,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 427
+   "clean_seconds": 1013
   },
   "abc-kids": {
    "state": "RUNNING",
-   "pid": 21308,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 427
+   "pid": 10400,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 187
   },
   "abc-family": {
    "state": "RUNNING",
-   "pid": 1904,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 427
+   "pid": 6252,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 426
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 7744,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 427
+   "clean_seconds": 1013
   },
   "sbs-2": {
    "state": "RUNNING",
-   "pid": 28212,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 425
+   "pid": 9952,
+   "restarts": 2,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 63
   },
   "sbs-food": {
    "state": "RUNNING",
-   "pid": 31992,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 426
+   "pid": 34184,
+   "restarts": 1,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 543
   },
   "sbs-world-movies": {
    "state": "RUNNING",
-   "pid": 32092,
-   "restarts": 0,
-   "last_error": null,
-   "clean_seconds": 421
+   "pid": 21308,
+   "restarts": 3,
+   "last_error": "stalled for 10s",
+   "clean_seconds": 138
   },
   "nitv": {
    "state": "RUNNING",
    "pid": 33764,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 423
+   "clean_seconds": 1009
   }
  }
 }
