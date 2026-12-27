@@ -1,16 +1,14 @@
 {
- "written": "2026-12-28T09:54:33+1100",
+ "written": "2026-12-28T10:04:30+1100",
  "pid": 32820,
  "bound": [
+  "7flix",
   "9gem",
-  "9life",
-  "9rush",
   "abc",
   "abc-family",
   "abc-kids",
   "abc-news",
   "nickelodeon",
-  "nine",
   "sbs",
   "sbs-world-movies"
  ],
@@ -20,14 +18,14 @@
    "pid": 7312,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 4808
+   "clean_seconds": 5405
   },
   "sbs": {
    "state": "RUNNING",
    "pid": 28500,
    "restarts": 6,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3770
+   "clean_seconds": 4367
   },
   "seven": {
    "state": "FAILED",
@@ -38,24 +36,24 @@
   },
   "nine": {
    "state": "RUNNING",
-   "pid": 34216,
-   "restarts": 2,
+   "pid": 30188,
+   "restarts": 4,
    "last_error": "stalled for 10s",
-   "clean_seconds": 5112
+   "clean_seconds": 105
   },
   "ten": {
-   "state": "RUNNING",
-   "pid": 18740,
-   "restarts": 9,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 397
+   "clean_seconds": 0
   },
   "abc-news": {
    "state": "RUNNING",
    "pid": 24948,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5214
+   "clean_seconds": 5811
   },
   "7mate": {
    "state": "FAILED",
@@ -76,42 +74,42 @@
    "pid": 31148,
    "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 380
+   "clean_seconds": 978
   },
   "7bravo": {
    "state": "RUNNING",
    "pid": 20664,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 106
+   "clean_seconds": 704
   },
   "9gem": {
    "state": "RUNNING",
    "pid": 32784,
    "restarts": 6,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3736
+   "clean_seconds": 4334
   },
   "9go": {
    "state": "RUNNING",
-   "pid": 30808,
-   "restarts": 2,
+   "pid": 28344,
+   "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 144
+   "clean_seconds": 190
   },
   "9life": {
    "state": "RUNNING",
-   "pid": 31048,
-   "restarts": 3,
+   "pid": 35680,
+   "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 4232
+   "clean_seconds": 127
   },
   "9rush": {
    "state": "RUNNING",
-   "pid": 17744,
-   "restarts": 2,
+   "pid": 24228,
+   "restarts": 4,
    "last_error": "stalled for 10s",
-   "clean_seconds": 4174
+   "clean_seconds": 145
   },
   "10-drama": {
    "state": "FAILED",
@@ -121,9 +119,9 @@
    "clean_seconds": 0
   },
   "10-comedy": {
-   "state": "RUNNING",
-   "pid": 20228,
-   "restarts": 4,
+   "state": "BACKOFF",
+   "pid": null,
+   "restarts": 8,
    "last_error": "stalled for 10s",
    "clean_seconds": 0
   },
@@ -132,56 +130,56 @@
    "pid": 3596,
    "restarts": 0,
    "last_error": null,
-   "clean_seconds": 5214
+   "clean_seconds": 5811
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 10400,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 4389
+   "clean_seconds": 4986
   },
   "abc-family": {
    "state": "RUNNING",
    "pid": 6252,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 4627
+   "clean_seconds": 5225
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 30232,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 173
+   "clean_seconds": 771
   },
   "sbs-2": {
    "state": "RUNNING",
    "pid": 34572,
    "restarts": 6,
    "last_error": "stalled for 10s",
-   "clean_seconds": 197
+   "clean_seconds": 794
   },
   "sbs-food": {
    "state": "RUNNING",
-   "pid": 31832,
-   "restarts": 4,
+   "pid": 19316,
+   "restarts": 6,
    "last_error": "stalled for 10s",
-   "clean_seconds": 475
+   "clean_seconds": 85
   },
   "sbs-world-movies": {
    "state": "RUNNING",
    "pid": 34348,
    "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 3916
+   "clean_seconds": 4514
   },
   "nitv": {
    "state": "RUNNING",
-   "pid": 24160,
-   "restarts": 2,
+   "pid": 11872,
+   "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 91
+   "clean_seconds": 558
   }
  }
 }
