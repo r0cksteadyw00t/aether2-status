@@ -2206,3 +2206,22 @@
 2026-12-28 10:14:01,911 INFO 7bravo: BACKOFF, restarts 4, last error: stalled for 10s
 2026-12-28 10:14:05,194 INFO 7bravo: STARTING, restarts 4, last error: stalled for 10s
 2026-12-28 10:14:14,919 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 3174800 bytes)
+2026-12-28 10:14:15,371 INFO 7bravo: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-28 10:14:41,866 INFO 9go: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-28 10:14:45,287 INFO 9go: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 10:14:45,658 INFO gate BYTES for https://i.mjh.nz/.r/go-nsw.m3u8 (5 segments, 22343988 bytes)
+2026-12-28 10:14:46,658 INFO 9go: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 10:15:05,197 INFO sbs-world-movies: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-28 10:15:09,302 INFO gate BYTES for https://i.mjh.nz/.r/sbs-4syd.m3u8 (5 segments, 8309056 bytes)
+2026-12-28 10:15:18,925 INFO sbs-world-movies: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-28 10:18:28,747 INFO 7bravo: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-28 10:18:31,895 INFO 7bravo: STARTING, restarts 5, last error: stalled for 10s
+2026-12-28 10:18:41,302 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2999024 bytes)
+2026-12-28 10:18:42,202 INFO 7bravo: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 10:19:20,975 INFO nine: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-28 10:19:25,831 INFO nine: STARTING, restarts 5, last error: stalled for 10s
+2026-12-28 10:19:27,162 INFO gate BYTES for https://i.mjh.nz/.r/channel-9-nsw.m3u8 (5 segments, 36198460 bytes)
+2026-12-28 10:19:29,573 INFO nine: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 10:19:31,136 INFO sbs-2: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-28 10:19:34,593 INFO sbs-2: STARTING, restarts 9, last error: stalled for 10s
+2026-12-28 10:19:36,389 INFO gate BYTES for https://i.mjh.nz/.r/sbs-2syd.m3u8 (5 segments, 16689344 bytes)
