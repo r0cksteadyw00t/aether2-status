@@ -1585,3 +1585,33 @@
 2026-12-27 13:56:31,162 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6447680 bytes)
 2026-12-27 13:56:31,735 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 3594224 bytes)
 2026-12-27 13:56:32,146 INFO nickelodeon: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-27 13:56:32,147 INFO abc-kids: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-27 14:08:31,389 INFO abc: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-27 14:08:34,403 INFO abc: STARTING, restarts 4, last error: stalled for 10s
+2026-12-27 14:08:39,158 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 7261184 bytes)
+2026-12-27 14:08:39,419 INFO abc: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-27 14:08:51,455 INFO abc: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-27 14:08:54,475 INFO abc: STARTING, restarts 5, last error: stalled for 10s
+2026-12-27 14:09:08,510 INFO gate SUSPECT for https://c.mjh.nz/abc-nsw.m3u8 (control https://www.cloudflare.com/cdn-cgi/trace: ConnectError)
+2026-12-27 14:09:08,549 INFO abc: BACKOFF, restarts 5, last error: gate: SUSPECT
+2026-12-27 14:09:12,561 INFO abc: STARTING, restarts 5, last error: gate: SUSPECT
+2026-12-27 14:09:28,074 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 9159776 bytes)
+2026-12-27 14:09:28,616 INFO abc: RUNNING, restarts 5, last error: gate: SUSPECT
+2026-12-27 14:09:28,616 INFO abc-news: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-27 14:09:31,627 INFO abc-news: STARTING, restarts 6, last error: stalled for 10s
+2026-12-27 14:09:43,095 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 6921280 bytes)
+2026-12-27 14:09:43,696 INFO abc: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-27 14:09:43,696 INFO abc-news: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-27 14:09:46,705 INFO abc: STARTING, restarts 6, last error: stalled for 10s
+2026-12-27 14:10:22,570 INFO gate BROKEN_SEGMENTS for https://c.mjh.nz/abc-nsw.m3u8 (segment: ReadTimeout)
+2026-12-27 14:10:22,825 INFO abc: FAILED, restarts 6, last error: gate: BROKEN_SEGMENTS
+2026-12-27 14:10:47,907 INFO nickelodeon: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-27 14:10:50,915 INFO nickelodeon: STARTING, restarts 7, last error: stalled for 10s
+2026-12-27 14:11:02,945 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6491312 bytes)
+2026-12-27 14:11:02,954 INFO nickelodeon: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-27 14:11:03,971 INFO abc-news: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-27 14:11:03,971 INFO abc-kids: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-27 14:11:06,687 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 8644672 bytes)
+2026-12-27 14:11:06,979 INFO abc-news: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-27 14:11:06,979 INFO abc-kids: STARTING, restarts 5, last error: stalled for 10s
+2026-12-27 14:11:07,263 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 4021744 bytes)
