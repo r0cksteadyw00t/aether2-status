@@ -2436,3 +2436,19 @@
 2026-12-28 12:20:31,455 INFO abc-entertains: BACKOFF, restarts 3, last error: stalled for 10s
 2026-12-28 12:20:34,464 INFO abc-entertains: STARTING, restarts 3, last error: stalled for 10s
 2026-12-28 12:20:34,938 INFO gate BYTES for https://c.mjh.nz/abc-me.m3u8 (5 segments, 8569280 bytes)
+2026-12-28 12:20:35,466 INFO abc-entertains: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-28 12:26:15,972 INFO abc-family: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-28 12:26:19,163 INFO abc-family: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 12:26:19,984 INFO gate BYTES for https://c.mjh.nz/abc-tv-plus.m3u8 (5 segments, 1904512 bytes)
+2026-12-28 12:26:20,190 INFO abc-family: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 12:32:39,242 INFO abc-kids: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-28 12:32:42,253 INFO abc-kids: STARTING, restarts 6, last error: stalled for 10s
+2026-12-28 12:33:07,213 INFO gate DEAD for https://c.mjh.nz/abc-kids.m3u8 (master: ConnectTimeout)
+2026-12-28 12:33:07,401 INFO abc-kids: FAILED, restarts 6, last error: gate: DEAD
+2026-12-28 12:33:07,401 INFO abc-entertains: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-28 12:33:10,411 INFO abc-entertains: STARTING, restarts 4, last error: stalled for 10s
+2026-12-28 12:33:30,609 INFO gate DEAD for https://c.mjh.nz/abc-me.m3u8 (master: ConnectTimeout)
+2026-12-28 12:33:31,491 INFO abc: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-28 12:33:31,491 INFO abc-entertains: FAILED, restarts 4, last error: gate: DEAD
+2026-12-28 12:33:34,500 INFO abc: STARTING, restarts 3, last error: stalled for 10s
+2026-12-28 12:33:44,314 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 5784240 bytes)
