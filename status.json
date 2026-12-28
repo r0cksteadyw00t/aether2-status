@@ -1,5 +1,5 @@
 {
- "written": "2026-12-28T12:04:30+1100",
+ "written": "2026-12-28T12:14:31+1100",
  "pid": 32820,
  "bound": [
   "abc",
@@ -12,7 +12,7 @@
    "pid": 36296,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 2860
+   "clean_seconds": 3461
   },
   "sbs": {
    "state": "FAILED",
@@ -124,28 +124,28 @@
    "pid": 27636,
    "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1053
+   "clean_seconds": 1654
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 9576,
    "restarts": 4,
    "last_error": "stalled for 10s",
-   "clean_seconds": 277
+   "clean_seconds": 878
   },
   "abc-family": {
-   "state": "BACKOFF",
-   "pid": null,
+   "state": "RUNNING",
+   "pid": 12828,
    "restarts": 5,
    "last_error": "stalled for 10s",
-   "clean_seconds": 0
+   "clean_seconds": 591
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 30232,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 7969
+   "clean_seconds": 8570
   },
   "sbs-2": {
    "state": "FAILED",
