@@ -2405,3 +2405,11 @@
 2026-12-28 11:46:46,834 INFO nickelodeon: BACKOFF, restarts 3, last error: stalled for 10s
 2026-12-28 11:46:50,319 INFO nickelodeon: STARTING, restarts 3, last error: stalled for 10s
 2026-12-28 11:46:53,712 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6424400 bytes)
+2026-12-28 11:46:54,246 INFO nickelodeon: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-28 11:56:20,815 INFO abc-family: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-28 11:56:25,602 INFO gate BYTES for https://c.mjh.nz/abc-tv-plus.m3u8 (5 segments, 1907136 bytes)
+2026-12-28 11:56:26,968 INFO abc-family: RUNNING, restarts 4, last error: stalled for 10s
+2026-12-28 11:59:47,906 INFO abc-kids: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-28 11:59:50,922 INFO abc-kids: STARTING, restarts 4, last error: stalled for 10s
+2026-12-28 11:59:51,393 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 3395888 bytes)
+2026-12-28 11:59:51,946 INFO abc-kids: RUNNING, restarts 4, last error: stalled for 10s
