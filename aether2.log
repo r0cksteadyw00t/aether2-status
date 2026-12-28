@@ -2304,3 +2304,24 @@
 2026-12-28 11:13:53,447 INFO nickelodeon: STARTING, restarts 1, last error: stalled for 10s
 2026-12-28 11:13:54,479 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6520832 bytes)
 2026-12-28 11:13:59,004 INFO nickelodeon: RUNNING, restarts 1, last error: stalled for 10s
+2026-12-28 11:14:01,503 INFO 10-comedy: FAILED, restarts 10, last error: stalled for 10s
+2026-12-28 11:16:30,824 INFO abc: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-28 11:16:34,568 INFO abc: STARTING, restarts 2, last error: stalled for 10s
+2026-12-28 11:16:36,995 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 10925856 bytes)
+2026-12-28 11:16:43,177 INFO abc: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-28 11:18:30,470 INFO nickelodeon: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-28 11:18:33,976 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6445056 bytes)
+2026-12-28 11:18:36,514 INFO nickelodeon: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-28 11:19:00,663 INFO sbs-food: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-28 11:19:03,696 INFO sbs-food: STARTING, restarts 9, last error: stalled for 10s
+2026-12-28 11:19:04,718 INFO gate BYTES for https://i.mjh.nz/.r/sbs-3syd.m3u8 (5 segments, 8324096 bytes)
+2026-12-28 11:19:07,322 INFO sbs-food: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-28 11:21:31,266 INFO 9rush: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-28 11:21:34,597 INFO 9rush: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 11:21:39,164 INFO gate BYTES for https://i.mjh.nz/.r/rush-nsw.m3u8 (5 segments, 21545928 bytes)
+2026-12-28 11:21:39,902 INFO 9rush: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 11:23:26,902 INFO nitv: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-28 11:23:29,940 INFO nitv: STARTING, restarts 5, last error: stalled for 10s
+2026-12-28 11:23:30,690 INFO gate BYTES for https://i.mjh.nz/.r/sbs-5nsw.m3u8 (5 segments, 16292288 bytes)
+2026-12-28 11:23:30,947 INFO nitv: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 11:24:25,810 INFO sbs-2: FAILED, restarts 10, last error: stalled for 10s
