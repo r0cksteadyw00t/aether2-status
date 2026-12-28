@@ -2415,3 +2415,24 @@
 2026-12-28 11:59:51,946 INFO abc-kids: RUNNING, restarts 4, last error: stalled for 10s
 2026-12-28 12:04:29,588 INFO abc-family: BACKOFF, restarts 5, last error: stalled for 10s
 2026-12-28 12:04:32,377 INFO gate BYTES for https://c.mjh.nz/abc-tv-plus.m3u8 (5 segments, 1901504 bytes)
+2026-12-28 12:04:32,706 INFO abc-family: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 12:16:09,000 INFO abc-entertains: BACKOFF, restarts 2, last error: stalled for 10s
+2026-12-28 12:16:14,786 INFO abc-entertains: STARTING, restarts 2, last error: stalled for 10s
+2026-12-28 12:16:15,062 INFO gate BYTES for https://c.mjh.nz/abc-me.m3u8 (5 segments, 7158336 bytes)
+2026-12-28 12:16:19,735 INFO abc-entertains: RUNNING, restarts 2, last error: stalled for 10s
+2026-12-28 12:19:53,167 INFO abc-kids: BACKOFF, restarts 5, last error: stalled for 10s
+2026-12-28 12:19:56,176 INFO abc-kids: STARTING, restarts 5, last error: stalled for 10s
+2026-12-28 12:20:09,272 INFO gate SUSPECT for https://c.mjh.nz/abc-kids.m3u8 (control https://www.google.com/generate_204: ConnectError)
+2026-12-28 12:20:09,338 INFO abc-kids: BACKOFF, restarts 5, last error: gate: SUSPECT
+2026-12-28 12:20:10,350 INFO abc-family: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-28 12:20:13,389 INFO abc-kids: STARTING, restarts 5, last error: gate: SUSPECT
+2026-12-28 12:20:25,934 INFO gate SUSPECT for https://c.mjh.nz/abc-kids.m3u8 (control https://www.google.com/generate_204: RemoteProtocolError)
+2026-12-28 12:20:26,442 INFO abc-kids: BACKOFF, restarts 5, last error: gate: SUSPECT
+2026-12-28 12:20:26,442 INFO abc-family: STARTING, restarts 6, last error: stalled for 10s
+2026-12-28 12:20:30,655 INFO gate BYTES for https://c.mjh.nz/abc-tv-plus.m3u8 (5 segments, 1901504 bytes)
+2026-12-28 12:20:31,338 INFO gate BYTES for https://c.mjh.nz/abc-kids.m3u8 (5 segments, 1993984 bytes)
+2026-12-28 12:20:31,455 INFO abc-kids: RUNNING, restarts 5, last error: gate: SUSPECT
+2026-12-28 12:20:31,455 INFO abc-family: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-28 12:20:31,455 INFO abc-entertains: BACKOFF, restarts 3, last error: stalled for 10s
+2026-12-28 12:20:34,464 INFO abc-entertains: STARTING, restarts 3, last error: stalled for 10s
+2026-12-28 12:20:34,938 INFO gate BYTES for https://c.mjh.nz/abc-me.m3u8 (5 segments, 8569280 bytes)
