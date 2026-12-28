@@ -2471,3 +2471,21 @@
 2026-12-28 13:01:08,027 INFO nickelodeon: BACKOFF, restarts 5, last error: stalled for 10s
 2026-12-28 13:01:11,576 INFO nickelodeon: STARTING, restarts 5, last error: stalled for 10s
 2026-12-28 13:01:11,698 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6421568 bytes)
+2026-12-28 13:01:12,627 INFO nickelodeon: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 13:08:21,661 INFO nickelodeon: BACKOFF, restarts 6, last error: stalled for 10s
+2026-12-28 13:08:21,661 INFO abc-family: FAILED, restarts 10, last error: stalled for 10s
+2026-12-28 13:08:24,670 INFO nickelodeon: STARTING, restarts 6, last error: stalled for 10s
+2026-12-28 13:08:37,072 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6435664 bytes)
+2026-12-28 13:08:37,738 INFO nickelodeon: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-28 13:08:47,782 INFO nickelodeon: BACKOFF, restarts 7, last error: stalled for 10s
+2026-12-28 13:08:50,792 INFO nickelodeon: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 13:09:12,095 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6459152 bytes)
+2026-12-28 13:09:12,946 INFO nickelodeon: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 13:09:17,970 INFO nickelodeon: BACKOFF, restarts 8, last error: ffmpeg ended (4294957242)
+2026-12-28 13:09:20,985 INFO nickelodeon: STARTING, restarts 8, last error: ffmpeg ended (4294957242)
+2026-12-28 13:09:29,581 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6488304 bytes)
+2026-12-28 13:09:30,077 INFO nickelodeon: RUNNING, restarts 8, last error: ffmpeg ended (4294957242)
+2026-12-28 13:09:50,171 INFO nickelodeon: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-28 13:09:53,180 INFO nickelodeon: STARTING, restarts 9, last error: stalled for 10s
+2026-12-28 13:09:56,086 INFO gate BYTES for https://i.mjh.nz/.r/10shake-nsw.m3u8 (5 segments, 6382848 bytes)
+2026-12-28 13:09:56,201 INFO nickelodeon: RUNNING, restarts 9, last error: stalled for 10s
