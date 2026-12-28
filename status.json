@@ -1,11 +1,9 @@
 {
- "written": "2026-12-28T11:34:30+1100",
+ "written": "2026-12-28T11:44:30+1100",
  "pid": 32820,
  "bound": [
   "abc",
   "abc-entertains",
-  "abc-family",
-  "abc-kids",
   "nickelodeon"
  ],
  "channels": {
@@ -14,12 +12,12 @@
    "pid": 36296,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1062
+   "clean_seconds": 1660
   },
   "sbs": {
-   "state": "RUNNING",
-   "pid": 29764,
-   "restarts": 8,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
    "clean_seconds": 0
   },
@@ -94,18 +92,18 @@
    "clean_seconds": 0
   },
   "9life": {
-   "state": "RUNNING",
-   "pid": 6584,
-   "restarts": 8,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 146
+   "clean_seconds": 0
   },
   "9rush": {
-   "state": "RUNNING",
-   "pid": 34696,
-   "restarts": 9,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 359
+   "clean_seconds": 0
   },
   "10-drama": {
    "state": "FAILED",
@@ -126,28 +124,28 @@
    "pid": 10640,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 948
+   "clean_seconds": 1546
   },
   "abc-kids": {
    "state": "RUNNING",
-   "pid": 3828,
-   "restarts": 2,
+   "pid": 9568,
+   "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1249
+   "clean_seconds": 191
   },
   "abc-family": {
    "state": "RUNNING",
-   "pid": 6252,
-   "restarts": 1,
+   "pid": 24748,
+   "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 10625
+   "clean_seconds": 193
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 30232,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 6171
+   "clean_seconds": 6769
   },
   "sbs-2": {
    "state": "FAILED",
@@ -175,7 +173,7 @@
    "pid": 32500,
    "restarts": 7,
    "last_error": "stalled for 10s",
-   "clean_seconds": 129
+   "clean_seconds": 727
   }
  }
 }
