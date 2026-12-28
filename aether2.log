@@ -2271,3 +2271,24 @@
 2026-12-28 10:53:38,592 INFO abc-news: RUNNING, restarts 4, last error: stalled for 10s
 2026-12-28 10:53:38,592 INFO 7flix: RUNNING, restarts 8, last error: stalled for 10s
 2026-12-28 10:53:38,592 INFO 7bravo: STARTING, restarts 9, last error: stalled for 10s
+2026-12-28 10:53:48,706 INFO gate BYTES for https://i.mjh.nz/.r/7bravo-fast.m3u8 (5 segments, 2797312 bytes)
+2026-12-28 10:57:00,277 INFO nine: FAILED, restarts 10, last error: stalled for 10s
+2026-12-28 10:57:00,277 INFO abc-news: STARTING, restarts 5, last error: stalled for 10s
+2026-12-28 10:57:00,277 INFO 7flix: BACKOFF, restarts 9, last error: stalled for 10s
+2026-12-28 10:57:00,277 INFO 7bravo: FAILED, restarts 10, last error: stalled for 10s
+2026-12-28 10:57:00,919 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 10551760 bytes)
+2026-12-28 10:57:07,046 INFO gate BYTES for https://i.mjh.nz/.r/7flix-syd.m3u8 (5 segments, 6327568 bytes)
+2026-12-28 10:57:18,517 INFO abc-news: RUNNING, restarts 5, last error: stalled for 10s
+2026-12-28 10:57:18,529 INFO 7flix: RUNNING, restarts 9, last error: stalled for 10s
+2026-12-28 10:59:55,417 INFO abc-news: STARTING, restarts 6, last error: stalled for 10s
+2026-12-28 10:59:55,418 INFO 7flix: FAILED, restarts 10, last error: stalled for 10s
+2026-12-28 10:59:56,213 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 9940736 bytes)
+2026-12-28 11:00:09,187 INFO abc-news: RUNNING, restarts 6, last error: stalled for 10s
+2026-12-28 11:01:11,860 INFO abc-news: STARTING, restarts 7, last error: stalled for 10s
+2026-12-28 11:01:12,903 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 6873888 bytes)
+2026-12-28 11:01:14,271 INFO abc-news: RUNNING, restarts 7, last error: stalled for 10s
+2026-12-28 11:01:31,394 INFO abc-news: STARTING, restarts 8, last error: stalled for 10s
+2026-12-28 11:01:33,820 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 6416304 bytes)
+2026-12-28 11:01:36,017 INFO abc-news: RUNNING, restarts 8, last error: stalled for 10s
+2026-12-28 11:02:03,063 INFO gate BYTES for https://c.mjh.nz/abc-news.m3u8 (5 segments, 5933696 bytes)
+2026-12-28 11:02:08,363 INFO abc-news: RUNNING, restarts 9, last error: stalled for 10s
