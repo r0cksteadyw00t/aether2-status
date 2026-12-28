@@ -2452,3 +2452,7 @@
 2026-12-28 12:33:31,491 INFO abc-entertains: FAILED, restarts 4, last error: gate: DEAD
 2026-12-28 12:33:34,500 INFO abc: STARTING, restarts 3, last error: stalled for 10s
 2026-12-28 12:33:44,314 INFO gate BYTES for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 5784240 bytes)
+2026-12-28 12:33:44,656 INFO abc: RUNNING, restarts 3, last error: stalled for 10s
+2026-12-28 12:34:56,283 INFO abc: BACKOFF, restarts 4, last error: stalled for 10s
+2026-12-28 12:34:59,291 INFO abc: STARTING, restarts 4, last error: stalled for 10s
+2026-12-28 12:35:24,216 INFO gate THROTTLED for https://c.mjh.nz/abc-nsw.m3u8 (5 segments, 9371296 bytes)
