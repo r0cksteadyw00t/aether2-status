@@ -1,10 +1,9 @@
 {
- "written": "2026-12-28T11:44:30+1100",
+ "written": "2026-12-28T11:54:31+1100",
  "pid": 32820,
  "bound": [
   "abc",
-  "abc-entertains",
-  "nickelodeon"
+  "abc-entertains"
  ],
  "channels": {
   "abc": {
@@ -12,7 +11,7 @@
    "pid": 36296,
    "restarts": 2,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1660
+   "clean_seconds": 2261
   },
   "sbs": {
    "state": "FAILED",
@@ -121,31 +120,31 @@
   },
   "nickelodeon": {
    "state": "RUNNING",
-   "pid": 10640,
-   "restarts": 2,
+   "pid": 27636,
+   "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 1546
+   "clean_seconds": 454
   },
   "abc-kids": {
    "state": "RUNNING",
    "pid": 9568,
    "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 191
+   "clean_seconds": 792
   },
   "abc-family": {
    "state": "RUNNING",
-   "pid": 24748,
-   "restarts": 2,
+   "pid": 25060,
+   "restarts": 3,
    "last_error": "stalled for 10s",
-   "clean_seconds": 193
+   "clean_seconds": 483
   },
   "abc-entertains": {
    "state": "RUNNING",
    "pid": 30232,
    "restarts": 1,
    "last_error": "stalled for 10s",
-   "clean_seconds": 6769
+   "clean_seconds": 7369
   },
   "sbs-2": {
    "state": "FAILED",
@@ -169,11 +168,11 @@
    "clean_seconds": 0
   },
   "nitv": {
-   "state": "RUNNING",
-   "pid": 32500,
-   "restarts": 7,
+   "state": "FAILED",
+   "pid": null,
+   "restarts": 10,
    "last_error": "stalled for 10s",
-   "clean_seconds": 727
+   "clean_seconds": 0
   }
  }
 }
